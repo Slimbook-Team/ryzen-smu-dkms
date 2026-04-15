@@ -1,3 +1,9 @@
+ryzen-smu-dkms (0.1.5+slimbook4.1) resolute; urgency=medium
+
+  * 26.04 release
+
+ -- Slimbook <dev@slimbook.com>  Wed, 15 Apr 2026 18:34:01 +0200
+
 ryzen-smu-dkms (0.1.5+slimbook4) noble; urgency=medium
 
   * custom dkms.conf
